@@ -1,0 +1,71 @@
+/* 1. Tokens (shared with Akezo until the brand kit arrives) */
+:root{
+  --terracotta:#9a5e44; --terracotta-deep:#86503a;
+  --blush:#f7f1ee; --beige:#efe2d5; --espresso:#3a2a22; --sand:#d9c4b2;
+  --bg:var(--terracotta); --ink:var(--espresso); --muted:#6f5d53; --surface:var(--blush);
+  --accent:var(--terracotta); --on-accent:#fff;
+  --font-display:"Lora",Georgia,serif; --font-accent:"Cormorant Garamond",Georgia,serif;
+  --font-body:"Jost",system-ui,sans-serif;
+  --step-0:clamp(1rem,.96rem + .2vw,1.0625rem);
+  --step-1:clamp(1.125rem,1.05rem + .4vw,1.375rem);
+  --step-2:clamp(1.75rem,1.4rem + 1.4vw,2.5rem);
+  --step-3:clamp(2.75rem,1.8rem + 4.2vw,5.25rem);
+  --radius:999px; --gutter:clamp(1.5rem,6vw,6rem); --max-w:70rem;
+  --space-section:clamp(4rem,3rem + 4vw,7rem);
+}
+/* 2. Site */
+body{background:var(--terracotta)}
+ul,ol{list-style:none;padding:0}
+.eyebrow{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--terracotta);font-weight:500}
+h2{font-size:var(--step-2);font-weight:400}
+h3{font-size:var(--step-1);font-weight:400}
+.btn{border-radius:var(--radius);font-weight:500;font-size:.9375rem;padding:.85em 1.6em}
+.btn--light{background:var(--blush);color:var(--espresso);padding:.6em 1.3em}
+
+/* Bands */
+.band{color:var(--blush)}
+.band a{text-decoration:none}
+.nav{display:flex;justify-content:space-between;align-items:center;padding-block:1.75rem}
+.nav ul{--gap:2rem;font-size:.9375rem}
+.logo{font-family:var(--font-display);font-size:1.375rem;letter-spacing:.02em}
+.logo span{font-family:var(--font-accent);font-style:italic}
+.band__intro{padding-block:clamp(3rem,2rem + 6vw,7rem) clamp(4rem,3rem + 6vw,8rem);text-align:center;justify-items:center;display:grid}
+.band__intro h1{font-family:var(--font-accent);font-style:italic;font-weight:500;font-size:var(--step-3);line-height:1.05}
+.pill{border:1px solid color-mix(in srgb,var(--blush) 55%,transparent);border-radius:var(--radius);padding:.45em 1.2em;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase}
+.lede{font-size:var(--step-1);opacity:.88;margin-inline:auto;max-width:36ch}
+
+/* Center card */
+.card-main{background:var(--surface);border-radius:1.5rem;padding:var(--space-section) clamp(1.5rem,5vw,5rem);display:grid;gap:var(--space-section);box-shadow:0 30px 60px -30px rgb(0 0 0 / .35)}
+.about{display:grid;gap:clamp(2rem,5vw,5rem);grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));align-items:center}
+.about p:not(.eyebrow){color:var(--muted);max-width:60ch}
+.about__img{aspect-ratio:3/2;border-radius:1rem;background:url(img/hs.jpg) center/cover,linear-gradient(135deg,var(--beige),var(--sand))}
+
+.holdings__head{display:grid;gap:1rem}
+.holdings__list{border-top:1px solid var(--sand)}
+.holdings__list li{display:grid;grid-template-columns:3rem 1fr auto;gap:1.5rem;align-items:center;padding-block:1.75rem;border-bottom:1px solid var(--sand)}
+.holdings__list p{color:var(--muted);margin-top:.25rem}
+.num{font-family:var(--font-accent);font-style:italic;font-size:1.5rem;color:var(--terracotta)}
+.link{color:var(--terracotta);font-weight:500;text-decoration:none;white-space:nowrap}
+.link:hover{text-decoration:underline}
+.tag{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border:1px solid var(--sand);border-radius:var(--radius);padding:.35em .9em;white-space:nowrap}
+
+.contact{background:var(--beige);border-radius:1rem;padding:clamp(2rem,4vw,3.5rem);display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:center;justify-content:space-between}
+.contact p{color:var(--muted)}
+
+/* Bottom band */
+.band--bottom{padding-block:var(--space-section) 2.5rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:2rem}
+.facts li{display:grid;gap:.25rem;border-left:1px solid color-mix(in srgb,var(--blush) 35%,transparent);padding-left:1.25rem}
+.facts strong{font-family:var(--font-accent);font-style:italic;font-weight:500;font-size:var(--step-2);line-height:1}
+.facts span{font-size:.875rem;opacity:.8}
+.affil{display:grid;gap:1rem}
+.affil .eyebrow{color:var(--blush);opacity:.75}
+.logo-slot{border:1px dashed color-mix(in srgb,var(--blush) 45%,transparent);border-radius:.5rem;padding:.9rem 1.5rem;font-size:.8125rem;opacity:.8}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;font-size:.8125rem;opacity:.7;border-top:1px solid color-mix(in srgb,var(--blush) 25%,transparent);padding-top:1.5rem}
+
+@media (max-width:40rem){
+  .nav ul li:not(:last-child){display:none}
+  .holdings__list li{grid-template-columns:2rem 1fr}
+  .holdings__list li > :last-child{grid-column:2;justify-self:start}
+  .card-main{width:calc(100% - 1.5rem);border-radius:1rem}
+}
