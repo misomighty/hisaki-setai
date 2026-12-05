@@ -11,90 +11,40 @@
   <link rel="stylesheet" href="base.css">
   <link rel="stylesheet" href="site.css">
 </head>
-<body>
-  <!-- Top band: identity + nav -->
-  <header class="band band--top">
-    <div class="wrap nav">
-      <a href="#" class="logo" aria-label="Hisaki Setai home">Hisaki <span>Setai</span></a>
-      <nav aria-label="Main"><ul class="cluster">
-        <li><a href="#about">About</a></li>
-        <li><a href="#holdings">Holdings</a></li>
-        <li><a href="#contact" class="btn btn--light">Contact</a></li>
-      </ul></nav>
-    </div>
-    <div class="wrap band__intro stack" style="--stack:1.5rem">
-      <p class="pill">Holding company · Est. 2026</p>
-      <h1>Quiet businesses, <br>built to last.</h1>
-      <p class="lede">We build and steward wellness brands rooted in the Japanese art of care.</p>
-    </div>
+<body class="screen">
+  <!-- Top band: nav -->
+  <header class="band nav">
+    <a href="./" class="logo" aria-label="Hisaki Setai home">Hisaki <span>Setai</span></a>
+    <nav aria-label="Main"><ul class="cluster">
+      <li class="hide-sm"><a href="https://misomighty.github.io/akezo/">Akezo</a></li>
+      <li class="hide-sm"><a href="mailto:hello@hisakisetai.com?subject=Partnerships">Partnerships</a></li>
+      <li><a href="mailto:hello@hisakisetai.com" class="btn btn--light">Contact</a></li>
+    </ul></nav>
   </header>
 
-  <!-- Center card: the business card -->
-  <main class="wrap card-main">
-    <section id="about" class="about">
-      <div class="stack" style="--stack:1.5rem">
-        <p class="eyebrow">Who we are</p>
-        <h2>Patient capital for the craft of care</h2>
-        <p>Hisaki Setai takes its name from a traditional form of Japanese massage. We hold that same philosophy as a company: slow, attentive, and made to last for generations rather than quarters.</p>
-        <p>We own and operate a small family of wellness businesses, giving each one the brand, systems and patience it needs to do its work well.</p>
+  <!-- Center: framed hero card -->
+  <main class="hero">
+    <a class="announce" href="https://misomighty.github.io/akezo/"><span class="announce__tag">Now open</span> Akezo, our Japanese massage studio <span aria-hidden="true">→</span></a>
+    <div class="hero__body">
+      <h1>Quiet businesses, <br>built to last.</h1>
+      <p>Hisaki Setai is a holding company that builds and stewards wellness brands rooted in the Japanese art of care.</p>
+      <div class="cluster hero__ctas">
+        <a href="mailto:hello@hisakisetai.com" class="btn">Contact us</a>
+        <a href="https://misomighty.github.io/akezo/" class="btn btn--ghost">Visit Akezo</a>
       </div>
-      <div class="about__img" role="img" aria-label="Washi paper and a smooth stone on raked sand"></div>
-    </section>
-
-    <section id="holdings" class="holdings stack" style="--stack:2rem">
-      <div class="holdings__head">
-        <p class="eyebrow">What we hold</p>
-        <h2>Our companies</h2>
-      </div>
-      <ol class="holdings__list">
-        <li>
-          <span class="num">01</span>
-          <div><h3>Akezo</h3><p>A Japanese massage studio offering shiatsu, hot stone and kobido rituals.</p></div>
-          <a href="https://misomighty.github.io/akezo/" class="link">Visit site <span aria-hidden="true">→</span></a>
-        </li>
-        <li>
-          <span class="num">02</span>
-          <div><h3>Akezo Home</h3><p>Oils, balms and bath goods drawn from our treatment rooms.</p></div>
-          <span class="tag">In development</span>
-        </li>
-        <li>
-          <span class="num">03</span>
-          <div><h3>Setai Academy</h3><p>Training and certification in traditional Japanese bodywork.</p></div>
-          <span class="tag">In development</span>
-        </li>
-      </ol>
-    </section>
-
-    <section id="contact" class="contact">
-      <div class="stack">
-        <h2>Work with us</h2>
-        <p>For partnerships, investment or press, write to us directly.</p>
-      </div>
-      <a href="mailto:hello@hisakisetai.com" class="btn">hello@hisakisetai.com</a>
-    </section>
+    </div>
   </main>
 
   <!-- Bottom band: credibility -->
-  <footer class="band band--bottom">
-    <div class="wrap stack" style="--stack:3rem">
-      <ul class="facts">
-        <li><strong>2026</strong><span>Year founded</span></li>
-        <li><strong>3</strong><span>Brands in portfolio</span></li>
-        <li><strong>100%</strong><span>Owner operated</span></li>
+  <footer class="band proof">
+    <p class="proof__label">Our companies and partners</p>
+    <div class="marquee" aria-label="Companies and partners">
+      <ul class="marquee__track">
+        <li>Akezo</li><li>Akezo Home</li><li>Setai Academy</li><li>Partner logo</li><li>Association logo</li><li>Certification</li>
+        <li aria-hidden="true">Akezo</li><li aria-hidden="true">Akezo Home</li><li aria-hidden="true">Setai Academy</li><li aria-hidden="true">Partner logo</li><li aria-hidden="true">Association logo</li><li aria-hidden="true">Certification</li>
       </ul>
-      <div class="affil">
-        <p class="eyebrow">Affiliations</p>
-        <ul class="cluster" style="--gap:.75rem">
-          <li class="logo-slot">Partner logo</li>
-          <li class="logo-slot">Association logo</li>
-          <li class="logo-slot">Certification</li>
-        </ul>
-      </div>
-      <div class="legal">
-        <span>© 2026 Hisaki Setai Co., Ltd. All rights reserved.</span>
-        <span>Registered company no. 0000000</span>
-      </div>
     </div>
+    <p class="legal">© 2026 Hisaki Setai Co., Ltd.</p>
   </footer>
 </body>
 </html>
