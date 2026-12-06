@@ -28,7 +28,7 @@ a{text-decoration:none}
 .logo__word{white-space:nowrap;font-family:var(--font-display);font-weight:600;font-size:1.25rem;letter-spacing:.14em;text-transform:uppercase}
 
 .hero{position:relative;min-height:0;border-radius:clamp(1rem,2vw,1.5rem);border:1px solid rgb(197 160 89 / .25);overflow:hidden;display:grid;grid-template-rows:auto 1fr;grid-template-columns:minmax(0,1fr);justify-items:center;align-items:center;gap:1.5rem;padding:var(--pad);text-align:center;
-  background:linear-gradient(rgb(15 36 34 / .66),rgb(15 36 34 / .66)),url(img/hs.jpg?v=7) center/cover,var(--teal)}
+  background:linear-gradient(rgb(15 36 34 / .66),rgb(15 36 34 / .66)),url(img/hs.jpg?v=8) center/cover,var(--teal)}
 .announce{display:flex;max-width:100%;align-items:center;gap:.75rem;white-space:nowrap;font-size:.8125rem;padding:.4em .5em .4em .4em;padding-right:1em;border-radius:var(--radius);background:rgb(250 248 245 / .1);border:1px solid rgb(197 160 89 / .5);backdrop-filter:blur(6px)}
 .announce__tag{background:var(--gold);color:var(--teal);border-radius:var(--radius);padding:.2em .7em;font-weight:500}
 .hero__body{display:grid;justify-items:center;gap:clamp(1rem,2.5vh,1.75rem)}
@@ -40,9 +40,13 @@ a{text-decoration:none}
 .hero__meta a{color:var(--gold)}
 .hero__meta a:hover{text-decoration:underline}
 
-.proof{justify-content:center;padding-block:clamp(1rem,2.5vh,1.75rem) max(clamp(1rem,2.5vh,1.75rem),env(safe-area-inset-bottom));gap:clamp(1rem,3vw,3rem)}
+.proof{justify-content:space-between;align-items:flex-end;padding-block:clamp(1rem,2.5vh,1.75rem) max(clamp(1rem,2.5vh,1.75rem),env(safe-area-inset-bottom));gap:clamp(1rem,3vw,3rem)}
 .proof__label,.legal{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
 .legal{letter-spacing:.04em;text-transform:none;color:var(--sand);opacity:.8}
+/* Contact block: same size + color as the copyright, one weight up, airy leading (after tacto's JP text block) */
+.contact{font-style:normal;font-size:.75rem;letter-spacing:.04em;line-height:1.75;color:var(--sand);opacity:.8;font-weight:500}
+.contact a{text-decoration:none}
+.contact a:hover{color:var(--gold);opacity:1}
 .marquee{flex:1;min-width:0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
 .marquee__track{display:flex;width:max-content;animation:scroll 30s linear infinite}
 .marquee__track li{font-family:var(--font-display);font-weight:500;font-size:1.25rem;letter-spacing:.04em;color:var(--sand);padding-inline:clamp(1.25rem,2.5vw,2.25rem);white-space:nowrap}
@@ -50,7 +54,7 @@ a{text-decoration:none}
 
 @media (max-width:48rem){
   .hide-sm{display:none}
-  .proof{flex-direction:column;align-items:stretch;text-align:center;gap:.75rem}
+  .proof{flex-direction:column;align-items:flex-start;gap:.75rem}
   .marquee{flex:none}
   .announce{font-size:.75rem}
   .logo{gap:.6rem}
